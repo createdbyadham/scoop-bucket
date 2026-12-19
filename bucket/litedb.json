@@ -1,13 +1,13 @@
 {
-    "version": "2.13.0",
+    "version": "2.13.1",
     "description": "Database client for SQLite, PostgreSQL and MySQL where AI agents' writes wait for your approval and can be undone",
     "homepage": "https://github.com/createdbyadham/LiteDB",
     "license": "MIT",
     "notes": "Settings > Agents in LiteDB copies the MCP command for this install.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/createdbyadham/LiteDB/releases/download/v2.13.0/LiteDB_2.13.0_x64-setup.exe#/dl.7z",
-            "hash": "2e44b19eb470aef76e4562f888782974d4975dc396aa2f5109e84661a4d5d749"
+            "url": "https://github.com/createdbyadham/LiteDB/releases/download/v2.13.1/LiteDB_2.13.1_x64-setup.exe#/dl.7z",
+            "hash": "5981a3cf01cf6ba8beb2cd76f1a9c096599e49be634ce8f2ab0b10cb407fe8a6"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
